@@ -1,6 +1,8 @@
-<p align="center">
-  <img src="./banner.png" alt="Hi, I’m Anish Kotikalapudi" width="100%">
-</p>
+<h2 align="center">
+  Hi, I'm<br>
+  <img src="./anish.png" alt="Anish Kotikalapudi" width="75%"><br>
+  <img src="./intro.svg" alt="Computer Science Student · Backend Developer · Applied Machine Learning" width="500">
+</h2>
 
 <p align="center">
   <strong>Computer Science · Amrita Vishwa Vidyapeetham, Coimbatore · Class of 2028</strong><br>

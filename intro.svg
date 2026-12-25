@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="48" viewBox="0 0 500 48">
+  <style>
+    text { font: 24px monospace; fill: #24292f; }
+    @media (prefers-color-scheme: dark) { text { fill: #f0f6fc; } }
+    @media (prefers-reduced-motion: reduce) { .animated { display: none; } .still { display: inline; } }
+  </style>
+  <text class="still" x="250" y="31" text-anchor="middle" display="none">Backend Developer</text>
+  <g class="animated">
+    <svg x="127.6" y="0" width="244.8" height="48" overflow="hidden">
+      <animate attributeName="width" dur="12s" repeatCount="indefinite" values="0;244.8;244.8;0;0" keyTimes="0;0.13333333333333333;0.27499999999999997;0.325;1"/>
+      <text x="0" y="31" textLength="244.8" lengthAdjust="spacingAndGlyphs">Backend Developer</text>
+    </svg>
+    <svg x="77.19999999999999" y="0" width="345.6" height="48" overflow="hidden">
+      <animate attributeName="width" dur="12s" repeatCount="indefinite" values="0;0;345.6;345.6;0;0" keyTimes="0;0.3333333333333333;0.4666666666666666;0.6083333333333333;0.6583333333333333;1"/>
+      <text x="0" y="31" textLength="345.6" lengthAdjust="spacingAndGlyphs">Computer Science Student</text>
+    </svg>
+    <svg x="77.19999999999999" y="0" width="345.6" height="48" overflow="hidden">
+      <animate attributeName="width" dur="12s" repeatCount="indefinite" values="0;0;345.6;345.6;0;0" keyTimes="0;0.6666666666666666;0.7999999999999999;0.9416666666666668;0.9916666666666667;1"/>
+      <text x="0" y="31" textLength="345.6" lengthAdjust="spacingAndGlyphs">Applied Machine Learning</text>
+    </svg>
+  </g>
+</svg>

@@ -22,7 +22,7 @@
     <rect x="58" y="48" width="10" height="10" rx="2" fill="#123819"/>
     <rect x="58" y="61" width="10" height="10" rx="2" fill="#123819"/>
     <rect x="58" y="74" width="10" height="10" rx="2" fill="#171c23"/>
-    <text x="58" y="30">Jan</text>
+    <text x="71" y="30">Jan</text>
     <rect x="58" y="87" width="10" height="10" rx="2" fill="#171c23"/>
     <rect x="58" y="100" width="10" height="10" rx="2" fill="#171c23"/>
     <rect x="58" y="113" width="10" height="10" rx="2" fill="#171c23"/>

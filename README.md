@@ -50,7 +50,7 @@ A turn-based strategy game where you can watch the AI search for its next move. 
 </p>
 
 <p align="center">
-  <a href="https://docs.github.com/articles/why-are-my-contributions-not-showing-up-on-my-profile"><img src="./contributions.svg" alt="Anish’s GitHub contribution calendar" width="95%"></a>
+  <a href="https://docs.github.com/articles/why-are-my-contributions-not-showing-up-on-my-profile"><img src="https://raw.githubusercontent.com/anish435/anish435/03831048c85d0c166a4ce0605a412ab9dd53885b/contributions.svg" alt="Anish’s GitHub contribution calendar" width="95%"></a>
 </p>
 
 <h2 align="center">Connect with Me</h2>

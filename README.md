@@ -1,4 +1,6 @@
-<h1 align="center">Hi, I’m Anish Kotikalapudi</h1>
+<p align="center">
+  <img src="./banner.png" alt="Hi, I’m Anish Kotikalapudi" width="100%">
+</p>
 
 <p align="center">
   <strong>Computer Science · Amrita Vishwa Vidyapeetham, Coimbatore · Class of 2028</strong><br>

@@ -1,6 +1,6 @@
 <h2 align="center">
   Hi, I'm<br>
-  <img src="./anish.png" alt="Anish Kotikalapudi" width="75%"><br>
+  <img src="https://raw.githubusercontent.com/anish435/anish435/3569b320206f0751348897a683093253220647ad/anish.png" alt="Anish Kotikalapudi" width="75%"><br>
   <img src="./intro.svg" alt="Backend Developer · Computer Science Engineer" width="500">
 </h2>
 

@@ -7,16 +7,12 @@
   <text class="still" x="250" y="31" text-anchor="middle" display="none">Backend Developer</text>
   <g class="animated">
     <svg x="127.6" y="0" width="244.8" height="48" overflow="hidden">
-      <animate attributeName="width" dur="12s" repeatCount="indefinite" values="0;244.8;244.8;0;0" keyTimes="0;0.13333333333333333;0.27499999999999997;0.325;1"/>
+      <animate attributeName="width" dur="9s" repeatCount="indefinite" values="0;244.8;244.8;0;0" keyTimes="0;0.15;0.41;0.49;1"/>
       <text x="0" y="31" textLength="244.8" lengthAdjust="spacingAndGlyphs">Backend Developer</text>
     </svg>
-    <svg x="77.19999999999999" y="0" width="345.6" height="48" overflow="hidden">
-      <animate attributeName="width" dur="12s" repeatCount="indefinite" values="0;0;345.6;345.6;0;0" keyTimes="0;0.3333333333333333;0.4666666666666666;0.6083333333333333;0.6583333333333333;1"/>
-      <text x="0" y="31" textLength="345.6" lengthAdjust="spacingAndGlyphs">Computer Science Student</text>
-    </svg>
-    <svg x="77.19999999999999" y="0" width="345.6" height="48" overflow="hidden">
-      <animate attributeName="width" dur="12s" repeatCount="indefinite" values="0;0;345.6;345.6;0;0" keyTimes="0;0.6666666666666666;0.7999999999999999;0.9416666666666668;0.9916666666666667;1"/>
-      <text x="0" y="31" textLength="345.6" lengthAdjust="spacingAndGlyphs">Applied Machine Learning</text>
+    <svg x="70" y="0" width="360" height="48" overflow="hidden">
+      <animate attributeName="width" dur="9s" repeatCount="indefinite" values="0;0;360;360;0;0" keyTimes="0;0.5;0.69;0.91;0.99;1"/>
+      <text x="0" y="31" textLength="360" lengthAdjust="spacingAndGlyphs">Computer Science Engineer</text>
     </svg>
   </g>
 </svg>

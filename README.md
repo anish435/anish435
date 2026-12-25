@@ -26,6 +26,14 @@ I built a payment risk dashboard that scores transactions in real time and shows
 
 A turn-based strategy game where you can watch the AI search for its next move. The board shows how many branches it skips using alpha–beta pruning.
 
-## Tools I use
+<h2 align="center">Tech Stack</h2>
 
-`Java` · `Python` · `TypeScript` · `Spring Boot` · `FastAPI` · `React` · `PostgreSQL` · `Docker`
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,python,ts,spring,fastapi,react,postgres,docker&amp;perline=8" alt="Java, Python, TypeScript, Spring Boot, FastAPI, React, PostgreSQL and Docker" width="400">
+</p>
+
+<h2 align="center">GitHub Stats</h2>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=anish435&amp;theme=gotham&amp;show_icons=true&amp;hide_border=true&amp;hide_rank=true&amp;hide_title=true&amp;bg_color=00000000&amp;text_color=8b949e&amp;icon_color=2aa198" alt="Anish’s GitHub stats">
+</p>

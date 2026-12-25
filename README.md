@@ -50,7 +50,7 @@ A turn-based strategy game where you can watch the AI search for its next move. 
 </p>
 
 <p align="center">
-  <img src="https://ssr-contributions-svg.vercel.app/_/anish435?chart=calendar&amp;format=svg&amp;dark=true&amp;theme=green&amp;widget_size=large" alt="Anish’s GitHub contribution calendar" width="95%">
+  <img src="https://ghchart.rshah.org/2ea043/anish435" alt="Anish’s GitHub contribution calendar" width="95%">
 </p>
 
 <h2 align="center">Connect with Me</h2>
